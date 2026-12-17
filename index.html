@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OorSuvai🍲| Taste the Tradition</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+    <header>
+        <h1>OorSuvai🍲</h1>
+        <p>Taste of our tradition🪷</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Flavours</a>
+        <a href="#about">Our Story</a>
+        <a href="#cart">Food Basket</a>
+    </nav>
+    <section id="home">
+        <h2>Welcome to OorSuvai🍲!</h2>
+        <h3>Bringing Traditional Flavours to your home</h3>
+        <p>Enjoy food made with our love and tradition</p>
+        <a href="#menu">Explore our Varieties</a>
+    </section>
+    <section id="#menu">
+        <h2>Our delicious Flavours</h2>
+        <div class="food-container">
+        <div class="food-card">
+            <img src="idly.jpg" alt="Idly"> 
+            <h3>Idly</h3>
+            <p>Soft and fluffy idlies</p>
+            <p>₹45</p>
+            <button data-name="Idly" data-price="45">Add to Cart</button>
+        </div>
+        <div class="food-card">
+            <img src="dosa.jpg" alt="Dosa">
+            <h3>Dosa</h3>
+            <p>All kind of dosa Varieties here as per your wish and taste!</p>
+            <p>₹60</p>
+            <button data-name="Dosa" data-price="60">Add to Cart</button>
+        </div>
+        <div class="food-card">
+            <img src="pongal.jpg" alt="Pongal">
+            <h3>Pongal</h3>
+            <p>Traditional South Indian Pongal</p>
+            <p>₹60</p>
+            <button data-name="Pongal" data-price="60">Add to Cart</button>
+        </div>
+      <div class="food-card">
+            <img src="meals.jpg" alt="South Indian Meals">
+            <h3>South Indian Meals</h3>
+            <p>pure traditional banana leaf meals</p>
+            <p>₹240</p>
+            <button data-name="South Indain Meals" data-price="240">Add to Cart</button>
+        </div>
+        <div class="food-card">
+            <img src="nethili.jpg" alt="Nethili Fish Gravy">
+            <h3>Nethili Fish gravy</h3>
+            <p>Our Authentic dish and you can feel our original traditional taste here!</p>
+            <p>₹85</p>
+            <button data-name="Nethili Fish Gravy" data-price="85">Add to Cart</button>
+        </div>
+        <div class="food-card">
+            <img src="briyani.jpg" alt="Mutton Briyani">
+            <h3>Mutton Briyani</h3>
+            <p>Authentic and spicy</p>
+            <p>₹210</p>
+            <button data-name="Mutton Briyani" data-price="210">Add to Cart</button>
+        </div>
+        <div class="food-card"> 
+            <img src="gulab.jpg" alt="Gulab jamun">
+            <h3>Gulab jamun</h3>
+            <p>Sweetest  dessert you have to try ever in ours!</p>
+            <p>₹30</p>
+            <button data-name="Gulab jamun" data-price="30">Add to Cart</button>
+        </div>
+        <div class="food-card">
+            <img src="paniyaram.jpg" alt="Kuli Paniyaram">
+            <h3>Kuli Paniyaram</h3>
+            <p>Our Signature Dish.Don't miss it!</p>
+            <p>₹50</p>
+            <button data-name="Kuli Paniyaram" data-price="50">Add to Cart</button>
+        </div>
+    </div>
+ </section>
+ <section id="about">
+    <h2> Let explore our OorSuvai Kathai</h2>
+    <p>We celebrates the original taste of our tradition </p>
+    <p>Once you taste it!You never forget it!</p>
+ </section>
+ <section id="cart">
+    <h2>My Tasty Basket</h2>
+    <div id="cart-container">
+        <p>Youur cart is empty!</p>
+    </div>
+    <p>Subtotal: ₹<span id="subtotal">0</span></p>
+    <p>Tax: ₹<span id="tax">0</span></p>
+    <h3>Total: ₹<span id="total">0</span></h3>
+    <p>Cart Items: <span id="cart-count">0</span></p>
+    <button type="button" id="checkout-btn">Proceed to Checkout</button>
+</section>
+ <section id="checkout" hidden>
+    <h2>Customer Details</h2>
+    <form id="checkout-form">
+        <label>Full Name:</label>
+        <input type="text" id="customer-name" placeholder=" your name">
+        <small id="name-error"></small>
+        <br><br>
+        <label>Phone:</label>
+        <input type="tel" id="customer-phone" placeholder="10 digit num">
+        <small id="phone-error"></small>
+        <br><br>
+        <label>Address:</label>
+        <textarea id="customer-address" placeholder="Delivery address"></textarea>
+        <small id="address-error"></small>
+        <br><br>
+        <label>Payment:</label>
+        <select id="payment">
+            <option value="">Select payment</option>
+            <option value="Cash on Delivery">Cash on Delivery</option>
+            <option value="UPI">UPI</option>
+            <option value="Card">Card</option>
+        </select>
+        <small id="payment-error"></small>
+        <br><br>
+        <button type="submit">Place Order</button>
+    </form>
+</section>
+ <section  id="confirmation"hidden>
+    <h2>😍Order placed Successfully</h2>
+    <p>Thank you for choosing us</p>
+    <div id="order-details"></div>
+    </section>
+    <footer>
+        <h3>OorSuvai🍲-Every Bite tells you a story!</h3>
+        <p>taste of our tradition</p>
+        </footer>
+        <script src="script.js"></script>   
+</body>
+</html>
